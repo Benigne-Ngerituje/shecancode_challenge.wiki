@@ -1,0 +1,6 @@
+# DEMO
+I can build web application and mobile which allow user to send /receive money.
+
+# codebase
+
+by explaining to new developer about E-wallet, I will use database/Mysquel by saving client credentials and use python for creating web application allowing user to access user interface.
